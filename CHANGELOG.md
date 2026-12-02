@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.13 — 2026-12-01
+
+### Highlights
+- Memory Watchdog in Settings → Memory Watchdog watches every second for runaway agent children and leaking app processes (with Notify Only and Auto-Kill modes, native notifications, local-LLM and host-app protections, bounded logging, and `proxyport watchdog status|check`)
+
 ## 0.1.12 — 2026-11-27
 
 ### Improved
