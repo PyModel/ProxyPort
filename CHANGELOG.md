@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.14 — 2026-12-05
+
+### Highlights
+- Support Kiri containers, published ports and local domains (*.kiri.local / *.kiri.localhost)
+
 ## 0.1.13 — 2026-12-01
 
 ### Highlights
